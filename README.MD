@@ -80,27 +80,6 @@ The model performance is evaluated using:
 
 ---
 
-## 🚀 Installation
-
-Clone the repository
-
-```bash
-git clone https://github.com/mh-shamsi/Diabetes-Prediction-KNN.git
-```
-
-Install dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-Launch Jupyter Notebook
-
-```bash
-jupyter notebook
-```
-
----
 
 ## 📌 Skills Demonstrated
 
